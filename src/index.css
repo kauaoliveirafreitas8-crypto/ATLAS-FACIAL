@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-gold: #C59B27;
+  --color-brand-gold-dark: #9A7316;
+  --color-brand-gold-light: #FBF4E2;
+  --color-brand-gold-accent: #E5C365;
+  --color-brand-primary: #C59B27;
+  --color-brand-primary-dark: #9A7316;
+  --color-brand-primary-light: #FBF4E2;
+  --color-brand-dark: #1A1715;
+  --color-brand-navy: #241F1B;
+  --color-brand-navy-light: #322B25;
+  --color-brand-cream: #FAF8F5;
+  --color-brand-sand: #F3EFEA;
+  --font-serif: 'Cinzel', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@keyframes scroll-x {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-x {
+  display: flex;
+  width: max-content;
+  animation: scroll-x 25s linear infinite;
+}
+
+.animate-scroll-x:hover {
+  animation-play-state: paused;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #B8860B 0%, #D4AF37 40%, #AA7C1E 70%, #C59B27 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #C59B27 0%, #E5C365 50%, #B8860B 100%);
+}
+
+.gold-glow {
+  box-shadow: 0 10px 30px -5px rgba(197, 155, 39, 0.25);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+

@@ -1,0 +1,8 @@
+{
+  "name": "LASERTERAPIA",
+  "description": "Atlas Visual de Anatomia para Harmonização Facial com mapas visuais organizados para estudo e consulta rápida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
